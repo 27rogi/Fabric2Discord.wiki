@@ -12,6 +12,7 @@ It's very easy to configure and start your own bot, all you need is to follow th
 7. Copy generated token and insert it in `token` property inside `<YOUR_MINECRAFT_PATH>/config/f2d/settings.conf` file.
 8. Copy `id`'s of the log and chat text channels using `Copy ID` (make sure that Discord's **Developer Mode** is enabled) and insert them in `logChannel` and `chatChannel` properties.  
 ![image](https://user-images.githubusercontent.com/10144091/173369542-7f65dc8f-f9f6-40ff-b0a5-922aba81d31f.png)  
+9. Invite your bot using https://discordtickets.app/invite-url-generator/.
 
 # Connecting Webhook
 You might want to see nice messages like this one.  
