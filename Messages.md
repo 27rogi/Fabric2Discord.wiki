@@ -19,7 +19,7 @@ Examples: `true`, `false`
 
 **Type: String**  
 Examples: `https://minotar.net/cube/%player:name%/32.png`
-### `message`
+### `body`
 **Basic text message, disabled if string is empty.**  
 
 **Type: String**  
